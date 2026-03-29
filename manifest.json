@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-plugin-starter",
+  "name": "Obsidian Plugin Starter",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "A minimal Obsidian plugin starter.",
+  "author": "小麦",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

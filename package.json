@@ -1,0 +1,15 @@
+{
+  "name": "obsidian-plugin-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal Obsidian plugin starter in TypeScript",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.3",
+    "obsidian": "^1.8.10",
+    "typescript": "^5.8.3"
+  }
+}
