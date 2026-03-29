@@ -42,3 +42,7 @@ npm run dev
 - 注册一个命令：`Say hello`
 
 你可以在 Obsidian 的命令面板里执行它。
+
+## Notes
+
+Initial scaffold generated locally.
